@@ -30,7 +30,6 @@ pytest
 
 | Method | Path              | Description          |
 |--------|-------------------|----------------------|
-| GET    | /recipes          | List all recipes     |
 | GET    | /recipes/{id}     | Get a single recipe  |
 | POST   | /recipes          | Create a recipe      |
 | PUT    | /recipes/{id}     | Update a recipe      |
